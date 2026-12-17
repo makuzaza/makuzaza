@@ -37,7 +37,7 @@
 ## 🚀 Featured Projects
  
 ### 📚 [EduJournal: Teacher's Gradebook and Report Card System](https://github.com/makuzaza/SWE-Project)
-<img src="https://github.com/makuzaza/SWE-Project/raw/main/Documents/screenshots/help.png" width="420" alt="EduJournal gradebook preview">
+<img src="https://github.com/makuzaza/SWE-Project/blob/main/Documents/screenshots/login.png" width="420" alt="EduJournal gradebook preview">
  
 Desktop application that replaces paper journals and scattered, non-centralized tools with one system for grade management. Administrators manage users, groups and courses, teachers enter grades and assessments, and students view their own results. Features role-based access, weighted averages, an analytics dashboard, CSV/PDF report cards, secure password storage and a UI in four languages (EN, RU, TR, AR). Built by a team of four over 8 Scrum sprints, with automated tests, code coverage, SonarQube analysis, performance benchmarks, a Jenkins CI/CD pipeline and Docker.
  
